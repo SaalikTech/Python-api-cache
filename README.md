@@ -13,8 +13,7 @@ An asynchronous Python API caching service built with FastAPI, HTTPX and SQLite.
 - Cache invalidation endpoint
 - Health endpoints and automated tests
 
-> This is a resilient cache service, not literally crash-proof. It uses durable storage and defensive failure handling, but production deployment still needs monitoring, backups, resource limits and operational recovery.
-
+This is a resilient cache service, not literally crash-proof. It uses durable storage and defensive failure handling, but production deployment still needs monitoring, backups, resource limits and operational recovery.
 ## Run locally
 
 ```bash
