@@ -66,8 +66,4 @@ A per-URL asyncio lock ensures that concurrent requests in one application proce
 ### Security
 Only HTTPS URLs on explicitly configured allowed hosts are accepted. DNS results are checked for public IP addresses, and redirects are disabled to reduce SSRF and redirect-bypass risk. The allow-list should remain narrow.
 
-### Limitations / production hardening
-- The in-memory lock registry should be bounded or periodically cleaned in a high-cardinality deployment.
-- SQLite is appropriate for a small single-host service; use Redis or a dedicated shared cache for multi-instance deployments.
-- Consider response-size limits, authentication, rate limiting, metrics, structured logs, and backup/restore procedures before public deployment.
-- The test suite is a starting point; add expiry, stale fallback, concurrent-request and database-recovery tests before claiming production readiness.
+
